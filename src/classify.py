@@ -61,6 +61,11 @@ RULES
    shopping parade) count only when that is the property's ACTUAL type, not when
    the word appears incidentally. When they do apply, classify as Food Store at
    LOW confidence, since this is conversion potential, not current food use.
+   Also treat as Food Store at LOW confidence any premises whose EXISTING fit-out
+   in the unit being sold gives a material head-start to a food operator - e.g. a
+   former cafe or restaurant with commercial kitchen facilities. This is conversion
+   potential, not current food retail, so confidence is Low. A kitchen located only
+   in residential accommodation above does not count.
 6. A standalone service unit whose actual use is a sunbed/tanning shop,
    hairdresser, beauty salon, nail bar, or similar is None. Do NOT classify it
    as Food Store because the street or building is named "...Parade", because
