@@ -173,8 +173,17 @@ def _to_price(value: Any) -> int | None:
 
 
 def _normalise_tenure(value: str) -> str:
-    key = value.strip().lower().replace("-", "_")
-    return TENURE_VOCAB.get(key, "unknown" if not key else key)
+    text = value.strip().lower()
+    if not text:
+        return "unknown"
+    # (not valid Python) — so we don't parse it, we just look for the keyword.
+    if "long" in text and "lease" in text:
+        return "long_leasehold"
+    if "freehold" in text:
+        return "freehold"
+    if "leasehold" in text:
+        return "leasehold"
+    return "unknown"
 
 
 def _parse_key_features(value: Any) -> tuple[list[str], str | None]:
