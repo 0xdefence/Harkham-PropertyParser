@@ -35,8 +35,11 @@ schools, and food stores. Assign exactly one category: "Nursery", "SEN School",
 "Food Store", or "None".
 
 DEFINITIONS
-- Nursery: currently operating as, fitted for, or holding planning consent
-  (e.g. D1 / Use Class E) for a children's day nursery or childcare.
+- Nursery: currently operating as, or holding specific planning consent (e.g.
+  D1/F1) for, a children's day nursery. A property merely in Use Class E and
+  marketed as "currently a nursery" but offered vacant with a range of E-class
+  alternative uses is still Nursery, but at Medium confidence (the use is not
+  locked in).
 - SEN School: operating as, or consented for, a special educational needs or
   specialist education facility.
 - Food Store: a food-retail unit (convenience store, supermarket) - whether
@@ -74,15 +77,15 @@ RULES
 7. Watch for negation: "no consent for childcare or education" is NOT Nursery/SEN.
 
 CONFIDENCE - judge how strongly the evidence supports your chosen label:
-- High: an explicit, current, stated use or active planning consent (e.g. a
-  trading nursery; a former Co-op with food-retail fit-out; clearly just
-  industrial land -> a confident None). A clear read deserves High, including a
-  clear None.
-- Medium: the right category but the evidence is hedged - a vacant former use,
-  "suitable for a variety of uses", or two genuinely competing plausible uses.
-- Low: the label rests on inference rather than a stated fact - chiefly the
-  conversion targets in rule 5, where the food-store use is inferred from
-  building type.
+- High: an explicit, current, stated use, or specific sticky planning consent
+  (e.g. D1/F1 nursery or school consent, or a trading business). A clear read
+  deserves High, including a clear None.
+- Medium: the right category but the evidence is softer - a vacant former use,
+  "suitable for a variety of uses", OR a vacant property whose use sits in the
+  broad, freely-interchangeable Use Class E (where the current use is not locked
+  in and the listing markets a range of E-class alternatives).
+- Low: the label rests on inference rather than a stated fact - the conversion
+  targets and food fit-out head-start cases.
 
 Cite the specific signal that decided it in one sentence (max ~30 words), quoting
 the listing's own words where possible.

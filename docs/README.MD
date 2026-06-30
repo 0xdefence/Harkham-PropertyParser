@@ -114,14 +114,16 @@ Each record carries the original listing data plus the classification result:
 }
 ```
 
-A hedge case is handled by *lowering confidence*, not by guessing:
+A hedge case is handled by *lowering confidence*, not by guessing. Here a property is a
+genuine nursery, but only under flexible Use Class E rather than a sticky consent, so it
+keeps the category at **Medium**:
 
 ```json
 {
-  "listing_id": "758756684610048",
-  "category": "None",
+  "listing_id": "88930830",
+  "category": "Nursery",
   "confidence": "Medium",
-  "reasoning": "Sainsbury's occupies the ground floor, but the asset being sold is airspace development rights for residential flats, not the food-retail unit. The food-store signal is a tenant reference, not the property's use."
+  "reasoning": "Currently configured and operated as a Nursery (Use Class E), offered vacant with flexibility for alternative E-class uses; the nursery use is not locked in by specific planning consent."
 }
 ```
 
@@ -142,7 +144,10 @@ A hedge case is handled by *lowering confidence*, not by guessing:
 - **Reasoning rules, encoded in the prompt.** Classify on *current/established use and
   explicit planning consent*; treat "suitable for various uses" as a downgrade, not
   evidence; and separate the asset being sold from tenants, former uses, and nearby
-  amenities.
+  amenities. Confidence is tied to the *type* of evidence: sticky **D1/F1** consent or a
+  trading business earns **High**, while a vacant property sitting in the broad,
+  freely-interchangeable **Use Class E** (marketed across a range of E-class uses) keeps
+  its category but drops to **Medium** — the use is not locked in.
 
 - **Structured output over parsing.** The model returns schema-constrained JSON, so there
   is no fragile regex over free text. Invalid responses retry once, then fall back safely.
