@@ -79,7 +79,7 @@
     },
     "category": "None",
     "confidence": "High",
-    "reasoning": "Undeveloped ancient woodland and quarry land with no stated current use or planning consent; \"subject to researching and gaining the necessary consents\" indicates speculative development potential only."
+    "reasoning": "Land sale: ancient woodland with old quarries, no stated or consented use for nursery, SEN school, or food retail; development is speculative and subject to planning consent."
   },
   {
     "listing_id": "72439054",
@@ -115,7 +115,7 @@
     },
     "category": "None",
     "confidence": "High",
-    "reasoning": "Ground floor is generic retail; first floor is storage; second floor is a dance studio. No food-retail, nursery, or SEN school use stated or implied."
+    "reasoning": "Ground floor is generic retail; first floor is storage; second floor is a dance studio. No food-retail use, nursery, or SEN school stated or implied."
   },
   {
     "listing_id": "73310018",
@@ -151,7 +151,7 @@
     },
     "category": "None",
     "confidence": "High",
-    "reasoning": "Former café now ceased trading; listing emphasizes \"variety of alternative uses\" (retail, office, wellness, hospitality) without stating current or consented use for nursery, SEN school, or food store."
+    "reasoning": "Former café with residential above, now vacant; not a food store (no current food-retail use or fit-out), nursery, or SEN school. Hospitality conversion potential does not change classification."
   },
   {
     "listing_id": "72075420",
@@ -187,7 +187,7 @@
     },
     "category": "None",
     "confidence": "High",
-    "reasoning": "Former doctor's surgery with vague \"variety of alternative uses\" language; no stated current use, planning consent, or fit-out for nursery, SEN school, or food retail."
+    "reasoning": "Former doctor's surgery with vague \"variety of alternative uses\" language; no stated current use, planning consent, or fit-out supporting Nursery, SEN School, or Food Store."
   },
   {
     "listing_id": "73430519",
@@ -221,9 +221,9 @@
       "floorAreaUnits": "sq. ft",
       "pricePerUnit": "133.3"
     },
-    "category": "Food Store",
-    "confidence": "Low",
-    "reasoning": "Property is a shopping parade (Premier Parade) with ground-floor commercial unit; shopping parades are named food-store conversion targets, though current use is a sunbed/tanning shop, not food retail."
+    "category": "None",
+    "confidence": "High",
+    "reasoning": "Ground-floor unit is a sunbed/tanning shop (a standalone service unit), not a food store; the \"Premier Parade\" name and nearby Budgens do not change the asset's own use."
   },
   {
     "listing_id": "70917694",
@@ -259,7 +259,7 @@
     },
     "category": "None",
     "confidence": "High",
-    "reasoning": "Mixed-use property: retail shop (currently Honeyz Bath Products manufacturing/retail) with workshop below and holiday apartment above; the asset is a generic retail unit with residential, not a food-store conversion target or nursery/SEN facility."
+    "reasoning": "Mixed-use property: retail shop (currently Honeyz Bath Products) with workshop and holiday apartment above; neither nursery, SEN school, nor food-store use."
   },
   {
     "listing_id": "143478371",
@@ -308,7 +308,7 @@
     },
     "category": "Food Store",
     "confidence": "Low",
-    "reasoning": "A public house, a named food-store conversion target; this is potential rather than current food-retail use, hence low confidence."
+    "reasoning": "A public house (freehouse), a named food-store conversion target; this is conversion potential rather than current food-retail use."
   },
   {
     "listing_id": "73361618",
@@ -344,7 +344,7 @@
     },
     "category": "None",
     "confidence": "High",
-    "reasoning": "Multi-let industrial and trade park with 15 units for general industrial/trade use; no evidence of nursery, SEN school, or food-store use or consent."
+    "reasoning": "Multi-let industrial and trade park with 15 units of \"steel portal frame construction\"; no stated use as nursery, SEN school, or food store, and industrial/trade parks fall outside the three target categories."
   },
   {
     "listing_id": "69044895",
@@ -380,7 +380,7 @@
     },
     "category": "None",
     "confidence": "High",
-    "reasoning": "Industrial manufacturing business (fire door and joinery), not a nursery, SEN school, or food-store conversion target."
+    "reasoning": "Industrial property operating as a fire door manufacturer and joinery service; no stated or intended use for nursery, SEN school, or food retail."
   },
   {
     "listing_id": "758742929390929",
@@ -423,7 +423,7 @@
     },
     "category": "None",
     "confidence": "High",
-    "reasoning": "Mixed-use investment property: ground-floor shop (let), three residential flats, and a workshop garage let to an established business; the asset sold is the freehold/leasehold interests, not a nursery, SEN school, or food-store unit itself."
+    "reasoning": "Mixed-use investment property: ground-floor retail shop (leased), three residential flats above, and a workshop/garage unit; the asset sold is the freehold interest in a multi-use building, not a single food-store, nursery, or SEN school use."
   },
   {
     "listing_id": "758775441528961",
@@ -470,7 +470,7 @@
     },
     "category": "None",
     "confidence": "High",
-    "reasoning": "Healthcare facility marketed for medical professionals and treatment rooms; not a nursery, SEN school, or food-store conversion target."
+    "reasoning": "Healthcare facility with treatment rooms marketed for medical professionals; not a nursery, SEN school, or food store."
   },
   {
     "listing_id": "HK-F002",
@@ -507,7 +507,7 @@
     "other": {},
     "category": "SEN School",
     "confidence": "High",
-    "reasoning": "Currently operating as independent SEN school with D1 (now F1) planning consent for non-residential institutions; dedicated sensory and therapy suite; capacity for 80 pupils aged 7-18 with complex needs."
+    "reasoning": "Currently operating as independent SEN school with F1 (formerly D1) planning consent for non-residential institutions; explicitly serves pupils aged 7-18 with complex needs."
   },
   {
     "listing_id": "HK-F004",
@@ -543,7 +543,7 @@
     "other": {},
     "category": "None",
     "confidence": "High",
-    "reasoning": "Vape retailer and hairdresser units with residential flats above; listing explicitly states \"no existing or applied-for consent for childcare, education, or food retail use.\""
+    "reasoning": "Ground-floor units let to vape retailer and hairdresser with residential above; listing explicitly states \"no existing or applied-for consent for childcare, education, or food retail use.\""
   },
   {
     "listing_id": "67195138",
@@ -578,7 +578,7 @@
     },
     "category": "Food Store",
     "confidence": "Low",
-    "reasoning": "Car showroom is a named food-store conversion target; current use is showroom with residential, but conversion potential supports Food Store classification at low confidence."
+    "reasoning": "A car showroom, a named food-store conversion target; this is conversion potential rather than current food-retail use, hence low confidence."
   },
   {
     "listing_id": "758763053880849",
@@ -625,7 +625,7 @@
     },
     "category": "Nursery",
     "confidence": "High",
-    "reasoning": "Established children's day nursery registered for 75 children aged 0–5, Good Ofsted rated, operating year-round with funded childcare provision."
+    "reasoning": "Established children's day nursery registered for 75 children aged 0–5, operating year-round with Good Ofsted rating and funded childcare provision."
   },
   {
     "listing_id": "88930830",
@@ -671,7 +671,7 @@
     },
     "category": "Nursery",
     "confidence": "High",
-    "reasoning": "Property is \"currently configured and operated as a Nursery (Use Class E)\" with vacant possession offered, establishing explicit current use as a children's nursery."
+    "reasoning": "Property is \"currently configured and operated as a Nursery (Use Class E)\" with vacant possession offered; an active, stated nursery use."
   },
   {
     "listing_id": "758756684610048",
@@ -714,7 +714,7 @@
     },
     "category": "None",
     "confidence": "High",
-    "reasoning": "Asset sold is airspace development rights for three apartments; Sainsbury's is a sitting tenant, not the property being acquired."
+    "reasoning": "The asset sold is airspace development rights for three apartments; the ground-floor Sainsbury's is a sitting tenant, not the subject of the sale."
   },
   {
     "listing_id": "89922468",
@@ -758,7 +758,7 @@
     },
     "category": "None",
     "confidence": "High",
-    "reasoning": "Light industrial warehouse complex explicitly described as \"suitable for manufacturing, storage, engineering and distribution uses\"; no nursery, SEN school, or food-store use or consent stated."
+    "reasoning": "Industrial and warehouse complex explicitly described as \"suitable for manufacturing, storage, engineering and distribution uses\"; no nursery, SEN school, or food-store use or consent stated."
   },
   {
     "listing_id": "88931949",
@@ -804,7 +804,7 @@
     },
     "category": "Nursery",
     "confidence": "High",
-    "reasoning": "\"Currently configured as a children's nursery\" with \"two fully enclosed play areas\" and \"superbly fitted specific to this user type\"; operating nursery with full vacant possession."
+    "reasoning": "Currently configured as a children's nursery with two fully enclosed play areas, well-equipped kitchen, and fit-out \"superbly fitted specific to this User Type\" for childcare."
   },
   {
     "listing_id": "73143559",
@@ -839,7 +839,7 @@
     },
     "category": "Food Store",
     "confidence": "High",
-    "reasoning": "Property is currently \"used as a small convenience store\" with retail fit-out; an established food-retail unit let on a 9-year lease."
+    "reasoning": "Property is currently used as a small convenience store with open plan retail space; an established food-retail unit."
   },
   {
     "listing_id": "HK-F003",
@@ -876,7 +876,7 @@
     "other": {},
     "category": "Nursery",
     "confidence": "High",
-    "reasoning": "D1 use class with explicit planning consent for children's day nursery; previously traded as nursery for 0-5 age group; retains nursery-specific fixtures including low-level sinks, fitted kitchen, and secured outdoor play area."
+    "reasoning": "Explicit D1 planning consent for children's day nursery; previously traded as nursery for 0-5 age group; retains nursery-specific fixtures including low-level sinks, fitted kitchen, and secured outdoor play area."
   },
   {
     "listing_id": "89908812",
@@ -922,6 +922,6 @@
     },
     "category": "Food Store",
     "confidence": "High",
-    "reasoning": "Former Costcutter supermarket with Class E planning consent; an established food-retail unit now vacant, retaining the commercial structure and basement storage typical of grocery retail."
+    "reasoning": "Former Costcutter supermarket with food-retail fit-out; an established food-store unit now vacant, meeting the definition of a former food-retail use."
   }
 ]

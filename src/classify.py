@@ -51,19 +51,33 @@ RULES
    explicit planning consent. Do not invent a use the listing does not support.
 2. Treat vague phrases like "suitable for a variety of alternative uses" as a
    reason to LOWER confidence or choose None - never as positive evidence.
-3. Classify the asset being SOLD. Ignore sitting tenants (a unit let to a
-   supermarket is not itself a food store if the asset sold is the building's
-   airspace or upper floors) and nearby amenities (a village school mentioned in
-   a pub listing does not make the pub a school).
+3. Classify the asset being SOLD, judged by its own use, type, or planning
+   consent - NOT by words that merely appear in the address, building name,
+   street name, or as a nearby business or amenity. A unit on a street called
+   "X Parade" is not a shopping parade; a shop near a Tesco is not itself a food
+   store; a property near a school is not a school or nursery.
 4. A former food-retail use (e.g. former Co-op / Costcutter) IS a Food Store.
-5. Named conversion targets (pubs, car showrooms, MOT centres, shopping parades)
-   are Food Store but at LOW confidence, since it is potential, not current use.
-6. Watch for negation: "no consent for childcare or education" is NOT Nursery/SEN.
+5. The named conversion targets (a public house, car showroom, MOT centre, or
+   shopping parade) count only when that is the property's ACTUAL type, not when
+   the word appears incidentally. When they do apply, classify as Food Store at
+   LOW confidence, since this is conversion potential, not current food use.
+6. A standalone service unit whose actual use is a sunbed/tanning shop,
+   hairdresser, beauty salon, nail bar, or similar is None. Do NOT classify it
+   as Food Store because the street or building is named "...Parade", because
+   the area is described as "convenience-led", or because a food store trades
+   nearby. Judge the unit's own use, not its name or neighbours.
+7. Watch for negation: "no consent for childcare or education" is NOT Nursery/SEN.
 
-CONFIDENCE
-- High: explicit, current, single use, or active planning consent.
-- Medium: right use but vacant / former / the listing copy hedges.
-- Low: inferred from conversion potential, or the signal is thin.
+CONFIDENCE - judge how strongly the evidence supports your chosen label:
+- High: an explicit, current, stated use or active planning consent (e.g. a
+  trading nursery; a former Co-op with food-retail fit-out; clearly just
+  industrial land -> a confident None). A clear read deserves High, including a
+  clear None.
+- Medium: the right category but the evidence is hedged - a vacant former use,
+  "suitable for a variety of uses", or two genuinely competing plausible uses.
+- Low: the label rests on inference rather than a stated fact - chiefly the
+  conversion targets in rule 5, where the food-store use is inferred from
+  building type.
 
 Cite the specific signal that decided it in one sentence (max ~30 words), quoting
 the listing's own words where possible.
